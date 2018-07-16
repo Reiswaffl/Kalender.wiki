@@ -4,7 +4,7 @@
 ### GUI
 * [GUIController](https://github.com/Reiswaffl/Kalendar/wiki/GUI-Controller)
 * [AddAppiontmentSceneController](https://github.com/Reiswaffl/Kalendar/wiki/AddAppiontmentSceneController)
-* SwitchUserSceneController
+* [SwitchUserSceneController] (https://github.com/Reiswaffl/Kalendar/wiki/SwitchUserSceneController)
 * AppiontmentRequestSceneController
 ### Logic
 * Logic 

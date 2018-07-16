@@ -1,4 +1,4 @@
-# Dokumentation Kalendar auf Basis von XML
+# Dokumentation | Klassen
 
 ## Klassen 
 ### GUI

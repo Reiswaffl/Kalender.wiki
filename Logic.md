@@ -1,0 +1,18 @@
+# Logic 
+In der `Logic`-Klasse befindet sich, wie der Name bereits sagt die Logik. Hier wird zum Beispiel übersprüft, ob ein Termin bereits vorhanden ist und die Informationen so soriert, dass sie zu der gewünschten Ausgabe passen. Diese Klasse ist weder direkt in die GUI noch direkt in die Datenspeicherung eingebunden, bildet aber das Herzstück der Logik des Projekts (Daher der Name:-)). 
+
+## Attribute 
+* `Writer writer` : Hierüber werden Informationen in der XML-File übergeben (in Form eines`String`)
+* `Reader reader` : Hierüber werden die Informationen beschafft (in Form eines `String`)
+* `int[] daysInMonth` : Speicher die Anzahl der Tage pro Monat (sollte später durch ein `enum` ersetzt werden 
+
+## Methoden
+* `String getDateTime()` : Gibt das aktuelle Datum zurück 
+* `String AddAppiontment()` : Fügt einen neuen Termin hinzu und testet zuerst, ob der Termin möglich ist 
+* `String GetDayInfo()` : Gibt die Informationen für einen bestimmten Tag zurück, schön sortiert (Wird für den Schnellüberblick im `MainWindow` verwendet. 
+* `void SwitchUser()` : Gibt an den `writer` weiter, dieser solle den Nutzer ändern 
+* `String AddUser()` : Gibt an den `writer` weiter, dieser solle einen neuen Nutzer erstellen. checkt aber davor, ob dieser bereits exestiert 
+* `String GetCurrentUser()` : Gibt den aktuellen Nutzer zurück 
+* `String[] DaysInOrder()` : Gibt die nächsten sieben Wochentage (mit richten Name) angefangen bei den aktuellen zurück
+* `String TransformToString` : Wandelt das aktuelle Datum in einen String um 
+* `String DayMonth()` : Checkt, ob sich der Tag für `GetDayInfo()` noch im aktuellen Monat befindet und handelt entsprechend

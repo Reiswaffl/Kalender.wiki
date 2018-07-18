@@ -7,7 +7,7 @@
 * [SwitchUserSceneController](https://github.com/Reiswaffl/Kalendar/wiki/SwitchUserSceneController)
 * [AppiontmentRequestSceneController](https://github.com/Reiswaffl/Kalendar/wiki/Logic)
 ### Logic
-* Logic 
+* [Logic](https://github.com/Reiswaffl/Kalendar/wiki/Logic)
 ### XML
 * XMLReader 
 * Reader 

@@ -10,5 +10,5 @@
 * [Logic](https://github.com/Reiswaffl/Kalendar/wiki/Logic)
 ### XML
 * [XMLReader](https://github.com/Reiswaffl/Kalendar/wiki/XMLReader)
-* Reader 
+* [Reader](https://github.com/Reiswaffl/Kalendar/wiki/Reader)
 * Writer 

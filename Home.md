@@ -1,5 +1,6 @@
 # Dokumentation | Klassen
-
+## Versändnis: 
+Bei allen Eingabeparameter die mit einen `!` gekennzeichnet sind bezeichen der Nachfolgende Text die Überschrifft der Eingabeparameter.
 ## Klassen 
 ### GUI
 * [GUIController](https://github.com/Reiswaffl/Kalendar/wiki/GUI-Controller)

@@ -1,5 +1,5 @@
 # Reader 
-Mit der Klasse `Reader` wird das lesen etwas weniger elementarere, hier sind die Eingabeparameter teilweise etwas ungenauer.
+Mit der Klasse `Reader` wird das lesen etwas weniger elementarere, hier sind die Eingabeparameter teilweise etwas ungenauer. Die Aufgabe dieser Klasse besteht darin die `Node`-Rückgabe des `xmlReader` in Einen `String`-Wert umzuwandeln, der dann in `ArrayList` zurückgegeben werden kann.
 
 ## Attribute
 * `XMLReader xmlReader` : Gibt die Informationen aus dem `XML-File` zurück (sehr elementar)

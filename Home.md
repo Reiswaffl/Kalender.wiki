@@ -8,6 +8,7 @@ Bei allen Eingabeparameter die mit einen `!` gekennzeichnet sind bezeichen der N
 * [SwitchUserSceneController](https://github.com/Reiswaffl/Kalendar/wiki/SwitchUserSceneController)
 * [FreeTimeSceneController](https://github.com/Reiswaffl/Kalender/wiki/FreeTimeSceneController)
 * [DeleteAppointmentSceneController](https://github.com/Reiswaffl/Kalender/wiki/DeleteAppointmentSceneController)
+* [AddTimeTableSceneController](https://github.com/Reiswaffl/Kalender/wiki/DeleteAppointmentSceneController)
 ### Logic
 * [Logic](https://github.com/Reiswaffl/Kalendar/wiki/Logic)
 ### XML

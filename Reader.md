@@ -7,8 +7,10 @@ Mit der Klasse `Reader` wird das lesen etwas weniger elementarere, hier sind die
 ## Methoden 
 * `ReturnValue getDayInformation(String user, int date)` : Gibt alle Termine eines Tages mit deren Zeiten zurück 
 * `Periods getPeriodsInformation(String user, int date, String start)` : Gibt die Informationen einer Periode zurück 
+* `PermAppointments getPermAppointments(String user)` : Gibt alle Permanenttermininformationen abhängig vom Nutzer zurück in Form von mehreren ArrayLists zurück, die in einen PermAppointments-Objekt gespeichert werden.
+* `ArrayList<String> getUserList()` : Gibt eine ArrayList mit allen Nutzernamen zurück
+* `boolean isRegistered(String id)` : Überprüft, ob ein Nutzer bereits eingetragen ist. 
 * `String, get nextFreeDay()`: Gibt den nächsten freien Tag (Tag ohne Termine, der nicht geblockt ist zurück) 
 * `String getCurrentUser()`: Gibt den aktuellen Nutzer zurück 
 * `String FormToString()` : `private`, dient um das Datum in einen String umzuwandeln, der für den `xmlReader` nutzbar ist
-* `boolean InTime()` : `private`, überprüft, ob ein Termin zeitlich gesehen möglich ist, (von 18:00 - 16:00 gibt nicht) 
- 
+* `boolean getUnlocked()` : Wandelt die `getUnlocked()`- Methode von einen `String` in ein `boolean` um 

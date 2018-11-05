@@ -1,5 +1,5 @@
 # DeleteAppointmentSceneController
-Der `DeleteAppointmentSceneControler` dient zum verarbeiten der ButtonActions der `DeleteAppointmentSceneController`. <br>
+Der `DeleteAppointmentSceneControler` dient zum verarbeiten der ButtonActions der `DeleteAppointmentScene`. <br>
 In diesem Fenster kann man einen Termin löschen
 ## Attribute 
 * `TextField start` : Hier kann der Start des Termins eingetragen werden 
